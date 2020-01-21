@@ -1,4 +1,64 @@
-Hoisting
-In Javascript, variable and function declarations get “hoisted” to top of your code before it runs. When the Javascript runtime executes your code, it first reorganizes what you have written so that all variable and function definitions are at the top of their current function scope. Developers that are new to Javascript often find hoisting strange, but it is a feature of the language that cannot be disabled. Learn to use hoisting as a tool!
-The Call Stack
-In Javascript, every synchronous function that is called is pushed onto a stack in V8. The function on top of the stack is always the function that is currently executing. When the function that is running returns it is “popped” off a stack. This stack is referred to as a Call Stack. V8 has a single Call Stack, therefor only one function can be running at a time. The Call Stack is always printed to the screen when an error is thrown, which helps developers to trace where errors have occurred in their code.
+# Hoisting
+_normally in javascript variable and value are hoisted in the top of the code, in execution time it recognizes what written then so the variable and function definitions are at the top of their function._
+
+***
+# The Call Stack :
+the function is run in the top, once it executed it will be poped.
+once the function will be running at the time.
+
+***
+# The Callback Queue 
+pass any results into the callback  and enqueue the callback,(functions stored on a call back not executing  they are waiting to but in other function that is in the call stack )
+
+***
+# The Event Loop
+push callback into the call stack if it's empty.
+ situation:
+* When the call stack pops its last function
+_event loop checks call back if exists it push it into ._
+* When both the call stack and callback queue are empty
+event loop watch call back when it exists it push direct onto call stalk.
+
+***
+# Javascript Callback Pattern:
+* asynchronous method.
+* doesn't let javascript wait to do it and tell it to keep work. 
+* error callback
+
+***
+# Javascript Promise Pattern (promises):
+* mange Asynchronous .
+* execute some and move on.
+* `.then()` >> give data that can deal with (resolved).
+* `.catch()` >> if rejected.
+
+***
+# File System I/O
+ fs module gives ability to contact with file and operator (create, read, write, update,...)
+
+***
+# Buffer
+global built-in node js constructor.
+deal with data with the binary system.
+
+***
+
+# Asynchronous Testing
+ * test via using the callback. (jest, mochajs).
+
+***
+Mock Testing_(fake info or data help to test the process)_
+help in a test of the processing of data, not the availability of data.
+
+   
+ 
+
+
+
+
+
+
+
+
+
+
